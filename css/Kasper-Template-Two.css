@@ -4,7 +4,7 @@
   box-sizing: border-box;
   padding: 0;
   margin: 0;
-  /*outline: 2px solid red;*/
+ /* outline: 2px solid red;*/
 }
 html {
   scroll-behavior: smooth;
@@ -309,7 +309,7 @@ header .container nav .toggle-menu{
       font-size: 5px;
       padding: 55px 30px;
       width: 100%;
-      height: 43%;
+      height: 50%;
       top: 50%;
       max-width: 100%;
       position: absolute;
@@ -370,6 +370,42 @@ header .container nav .toggle-menu{
 .landing .photo .cover-transparent .bullest li.color-white{
   background-color: transparent;
 }
+@media (min-width:370px) and (max-width:375px){
+    .landing  .photo .cover-transparent .text{
+      font-size: 10px;
+      padding: 20px 30px;
+      width: 100%;
+      height: 65%;
+      top: 50%;
+      max-width: 100%;
+      position: absolute;
+    }
+    .landing  .photo .cover-transparent .text p{
+      font-size: 16px;
+      max-width: 100%;
+      padding:0px 0px;
+      margin-left: 20px;
+      padding-top: 20px;
+    }
+  }
+  @media (min-width:359px) and (max-width:361px){
+    .landing  .photo .cover-transparent .text{
+      font-size: 10px;
+      padding: 35px 30px;
+      width: 100%;
+      height: 60%;
+      top: 50%;
+      max-width: 100%;
+      position: absolute;
+    }
+    .landing  .photo .cover-transparent .text p{
+      font-size: 16px;
+      max-width: 100%;
+      padding:0px 0px;
+      margin-left: 20px;
+      padding-top: 5px;
+    }
+  }
 /* end landing */
 
 /* start section */
@@ -398,6 +434,7 @@ section .container-header{
   width: 125px;
   height: 2px;
 }
+/*
 @media (max-width:768px){
   .header-light h1::before{
   content: "";
@@ -418,6 +455,7 @@ section .container-header{
   height: 2px;
 }
 }
+*/
 .header-light h1::after{
   content: "";
   position: absolute;
@@ -445,6 +483,7 @@ section .container-header{
   font-size: 16px;
   
 }
+/*
 @media (max-width:767px){
   .header-light h1{
     font-size: 40px;
@@ -455,7 +494,7 @@ section .container-header{
    text-transform: uppercase;
    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   }
-  
+  */
 .header-light p{
           padding: 0px 20px;
         letter-spacing: 0.5px;
@@ -468,9 +507,6 @@ section .container-header{
         max-width: 100%;
         padding-top: 10px;
   
-  
-
-}
 }
 section .container .services-content{
   display: grid;
@@ -514,15 +550,27 @@ section .container .services-content .srv h3{
   font-size: 20px;
   color: var(--main-color);
 }
-@media (max-width:767px){
-  section .container .services-content .srv{
+
+@media(min-width:374px) and (max-width:375px){
+  .header-light p {
+    padding: 0px 0px;
+    letter-spacing: 0.5px;
+    color: #777;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    margin-left: 0px;
+    margin-bottom: 80px;
+    max-width: 100%;
+    padding-top: 10px;
+  }
+   section .container .services-content .srv{
     display: flex;
     flex-direction: column;
     text-align: center;
     justify-content: center;
     margin-bottom: 40px;
-    
-    width: 95%; 
+    width: 83%; 
     
   }
   section .container .services-content .srv h3{
@@ -532,7 +580,6 @@ section .container .services-content .srv h3{
    
   }
   section .container .services-content .srv .text p{
-    padding: 0px 20px;
     letter-spacing: 0.6px;
    
   }
@@ -547,6 +594,306 @@ section .container .services-content .srv h3{
     
 }
 }
+@media(min-width:413px) and (max-width:414px){
+  .header-light p {
+    padding: 0px 0px;
+    letter-spacing: 0.5px;
+    color: #777;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    margin-left: 0px;
+    margin-bottom: 80px;
+    max-width: 100%;
+    padding-top: 10px;
+  }
+   section .container .services-content .srv{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    margin-bottom: 40px;
+    width: 92%; 
+    
+  }
+  section .container .services-content .srv h3{
+    margin-top: 25px;
+    
+    
+   
+  }
+  section .container .services-content .srv .text p{
+    letter-spacing: 0.6px;
+   
+  }
+  section .container .services-content .srv i,p{
+  margin-right: 0px;
+  margin-bottom: 0px;
+}
+  section .container .services-content .srv i{
+    margin-bottom: 0px;
+    margin-top: 0px; 
+    padding: 0;
+    
+}
+}
+@media(min-width:389px) and (max-width:390px){
+  .header-light p {
+    padding: 0px 0px;
+    letter-spacing: 0.5px;
+    color: #777;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    margin-left: 0px;
+    margin-bottom: 80px;
+    max-width: 100%;
+    padding-top: 10px;
+  }
+   section .container .services-content .srv{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    margin-bottom: 40px;
+    width: 86%; 
+    
+  }
+  section .container .services-content .srv h3{
+    margin-top: 25px;
+    
+    
+   
+  }
+  section .container .services-content .srv .text p{
+    letter-spacing: 0.6px;
+    padding: 0px 10px;
+   
+  }
+  section .container .services-content .srv i,p{
+  margin-right: 0px;
+  margin-bottom: 0px;
+}
+  section .container .services-content .srv i{
+    margin-bottom: 0px;
+    margin-top: 0px; 
+    padding: 0;
+    
+}
+}
+@media(min-width:429px) and (max-width:430px){
+  .header-light p {
+    padding: 0px 0px;
+    letter-spacing: 0.5px;
+    color: #777;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    margin-left: 0px;
+    margin-bottom: 80px;
+    max-width: 100%;
+    padding-top: 10px;
+  }
+   section .container .services-content .srv{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    margin-bottom: 40px;
+    width: 95%; 
+    
+  }
+  section .container .services-content .srv h3{
+    margin-top: 25px;
+    
+    
+   
+  }
+  section .container .services-content .srv .text p{
+    letter-spacing: 0.6px;
+    padding: 0px 10px;
+   
+  }
+  section .container .services-content .srv i,p{
+  margin-right: 0px;
+  margin-bottom: 0px;
+}
+  section .container .services-content .srv i{
+    margin-bottom: 0px;
+    margin-top: 0px; 
+    padding: 0;
+    
+}
+}
+@media(min-width:411px) and (max-width:412px){
+  .header-light p {
+    padding: 0px 0px;
+    letter-spacing: 0.5px;
+    color: #777;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    margin-left: 0px;
+    margin-bottom: 80px;
+    max-width: 100%;
+    padding-top: 10px;
+  }
+   section .container .services-content .srv{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    margin-bottom: 40px;
+    width: 91%; 
+    
+  }
+  section .container .services-content .srv h3{
+    margin-top: 25px;
+    
+    
+   
+  }
+  section .container .services-content .srv .text p{
+    letter-spacing: 0.6px;
+    padding: 0px 5px;
+   
+  }
+  section .container .services-content .srv i,p{
+  margin-right: 0px;
+  margin-bottom: 0px;
+}
+  section .container .services-content .srv i{
+    margin-bottom: 0px;
+    margin-top: 0px; 
+    padding: 0;
+    
+}
+}
+@media(min-width:359px) and (max-width:360px){
+  .header-light p {
+    padding: 0px 0px;
+    letter-spacing: 0.5px;
+    color: #777;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    margin-left: 0px;
+    margin-bottom: 80px;
+    max-width: 100%;
+    padding-top: 10px;
+  }
+   section .container .services-content .srv{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    margin-bottom: 40px;
+    width: 80%; 
+    
+  }
+  section .container .services-content .srv h3{
+    margin-top: 25px;
+    
+    
+   
+  }
+  section .container .services-content .srv .text p{
+    letter-spacing: 0.6px;
+    padding: 0px 5px;
+   
+  }
+  section .container .services-content .srv i,p{
+  margin-right: 0px;
+  margin-bottom: 0px;
+}
+  section .container .services-content .srv i{
+    margin-bottom: 0px;
+    margin-top: 0px; 
+    padding: 0;
+    
+}
+}
+@media(min-width:343px) and (max-width:344px){
+  .header-light p {
+    padding: 0px 0px;
+    letter-spacing: 0.5px;
+    color: #777;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    margin-left: 0px;
+    margin-bottom: 80px;
+    max-width: 100%;
+    padding-top: 10px;
+  }
+   section .container .services-content .srv{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    margin-bottom: 40px;
+    width: 76%; 
+    
+  }
+  section .container .services-content .srv h3{
+    margin-top: 25px;
+    
+    
+   
+  }
+  section .container .services-content .srv .text p{
+    letter-spacing: 0.6px;
+   
+  }
+  section .container .services-content .srv i,p{
+  margin-right: 0px;
+  margin-bottom: 0px;
+}
+  section .container .services-content .srv i{
+    margin-bottom: 0px;
+    margin-top: 0px; 
+    padding: 0;
+    
+}
+}
+@media(max-width:767px){
+  .header-light p {
+    padding: 0px 0px;
+    letter-spacing: 0.5px;
+    color: #777;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    margin-left: 0px;
+    margin-bottom: 80px;
+    max-width: 100%;
+    padding-top: 10px;
+  }
+   section .container .services-content .srv{
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    margin-bottom: 40px; 
+    
+  }
+  section .container .services-content .srv h3{
+    margin-top: 25px;
+  }
+  section .container .services-content .srv .text p{
+    letter-spacing: 0.6px;
+  }
+  section .container .services-content .srv i,p{
+  margin-right: 0px;
+  margin-bottom: 0px;
+}
+  section .container .services-content .srv i{
+    margin-bottom: 0px;
+    margin-top: 0px; 
+    padding: 0;
+    
+}
+}
+
 /*end services*/
 
 /*start design*/
@@ -659,6 +1006,22 @@ section .container .services-content .srv h3{
 @media (max-width:767px){
     .design .design-transparent .image{
       display: none;
+    }
+  }
+  
+  @media(min-width:768px) and (max-width:853px){
+    .design .design-transparent .text{
+      position: absolute;
+  top: 50%;
+  right: 0;
+  left: 75%;
+  transform: translate(-50%,-50%);
+  width: 55%;
+  height: 60%;
+  background-color: var(--transparent-color);
+  color: white;
+  padding: 50px 50px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     }
   }
   /*end design*/
@@ -1538,4 +1901,83 @@ address{
   color: var(--main-color);
   font-weight: bold;
 }
+@media (max-width: 767px) {
+  .footer{
+    height: 45vh;
+    width: 100%;
+  }
+  .footer .container .text h4{
+    margin-top: 30px;
+  }
+}
+@media (min-width: 374px) and (max-width: 376px) {
+  .footer{
+    height: 50vh;
+    width: 100%;
+  }
+  .footer .container .text h4{
+    margin-top: 30px;
+  }
+}
+@media (min-width: 819px) and (max-width: 821px) {
+  .footer{
+    height: 30vh;
+    width: 100%;
+  }
+  .footer .container img {
+    margin-top: 50px;
+  }
+  .footer .container .text{
+    margin-top: 0px;
+  }
+  .footer .container .text h4{
+    margin-top: 10px;
+  }
+}
+@media (min-width: 852px) and (max-width: 854px) {
+  .footer{
+    height: 30vh;
+    width: 100%;
+  }
+  .footer .container img {
+    margin-top: 50px;
+  }
+  .footer .container .text{
+    margin-top: 0px;
+  }
+  .footer .container .text h4{
+    margin-top: 30px;
+  }
+}
+@media (min-width: 1023px) and (max-width: 1035px) {
+  .footer{
+    height: 60vh;
+    width: 100%;
+  }
+  .footer .container img {
+    margin-top: 50px;
+  }
+  .footer .container .text{
+    margin-top: 0px;
+  }
+  .footer .container .text h4{
+    margin-top: 30px;
+  }
+}
+@media (min-width: 1279px) and (max-width: 1281px) {
+  .footer{
+    height: 47vh;
+    width: 100%;
+  }
+  .footer .container img {
+    margin-top: 50px;
+  }
+  .footer .container .text{
+    margin-top: 0px;
+  }
+  .footer .container .text h4{
+    margin-top: 25px;
+  }
+}
+
 /*end footer*/
